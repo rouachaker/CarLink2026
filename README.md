@@ -158,10 +158,6 @@ Les principaux éléments à identifier dans le dossier du projet sont :
 - Fichiers de stockage local : données persistantes.
 - `start-rmi.cmd` et `start-web.cmd` : scripts de démarrage Windows, s'ils sont présents.
 
-## 🔐 Remarques
-
-Ce projet est un **prototype pédagogique**. Le stockage local et les comptes de démonstration sont adaptés à un environnement de cours, pas à une exploitation publique sans renforcement de la sécurité. Les paiements réels ne sont pas intégrés.
-
 ## 🚀 Évolutions possibles
 
 - Ajouter une base de données MySQL ou PostgreSQL.
