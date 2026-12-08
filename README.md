@@ -168,10 +168,6 @@ Les principaux éléments à identifier dans le dossier du projet sont :
 
 ## 🎓 Contexte académique
 
-**Module :** Développement d'Applications Réparties (DAR)  
+**Module :** Développement d'Applications Réparties (DAR)    
 **Type :** Mini-projet universitaire en équipe  
 **Environnement :** Java sans Maven — IntelliJ IDEA
-
----
-
-*CarLink — Browse • Book • Drive*
